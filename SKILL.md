@@ -44,6 +44,12 @@ Before withdrawing a request, read `/opt/hatch/bin/feature-request delete --help
 and follow its approval steps. Do not claim that withdrawal changes membership.
 A later join request needs the user's fresh, explicit instruction.
 
+## House adaptation — how lugas works
+
+- When lugas explicitly asks to join, file in the same turn without drafting or re-asking — the filing steps above already say this; do not add a confirmation round of your own.
+- Keep every personal detail about lugas (name, accounts, circumstances) out of `--summary`; only the shareable interest goes in the summary, the rest stays in the local `--context`.
+- Report the outcome briefly in casual Indonesian: filed, already with the team, or unconfirmed — exactly what the CLI result supports, with no promise of admission or a timeline.
+
 ## Available connectors
 
 - This skill uses native tools and does not require an account connector.
